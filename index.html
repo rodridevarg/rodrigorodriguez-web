@@ -1,449 +1,388 @@
-<!DOCTYPE html>
-<html lang="es-AR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Secretaria Virtual para Médicos | Recuperá pacientes perdidos</title>
-  <meta name="description" content="Menos inasistencias, más consultas. Agendás. Ellos confirman. No llegan. Y no te avisan. Agendá una reunión sin costo." />
-  <meta name="author" content="Rodrigo Rodriguez" />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#f7f9fb" />
-  <meta name="msapplication-TileColor" content="#f7f9fb" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="Secretaria Virtual Médica" />
-  <meta name="format-detection" content="telephone=no" />
-  <link rel="canonical" href="https://rodrigorodriguez.com.ar/" />
-  <link rel="manifest" href="manifest.json" />
+<!doctype html>
+<html lang="es-AR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rodrigo Rodriguez | Software a medida y desarrollo de apps</title>
+<meta name="description" content="Desarrollo apps web y móviles, integro sistemas y automatizo procesos en Argentina. Conocé mis proyectos y contame tu idea por WhatsApp.">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Rodrigo Rodriguez | Software a medida y desarrollo de apps"><meta property="og:description" content="Desarrollo apps web y móviles, integro sistemas y automatizo procesos en Argentina. Conocé mis proyectos y contame tu idea por WhatsApp.">
+<meta property="og:url" content="https://rodrigorodriguez.com.ar/"><meta property="og:image" content="https://rodrigorodriguez.com.ar/compartir.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rodrigo Rodriguez, especialista en software">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://rodrigorodriguez.com.ar/#rodrigo", "name": "Rodrigo Rodriguez", "jobTitle": "Especialista en software", "url": "https://rodrigorodriguez.com.ar/", "image": "https://rodrigorodriguez.com.ar/rodrigo.jpg", "knowsAbout": ["Desarrollo de aplicaciones móviles", "Software a medida", "Inteligencia artificial", "Integración de sistemas"]}, {"@type": "WebPage", "name": "Rodrigo Rodriguez | Software a medida y desarrollo de apps", "url": "https://rodrigorodriguez.com.ar/", "description": "Desarrollo apps web y móviles, integro sistemas y automatizo procesos en Argentina. Conocé mis proyectos y contame tu idea por WhatsApp.", "inLanguage": "es-AR", "author": {"@id": "https://rodrigorodriguez.com.ar/#rodrigo"}, "mainEntity": {"@id": "https://rodrigorodriguez.com.ar/#proyectos"}}, {"@type": "ItemList", "@id": "https://rodrigorodriguez.com.ar/#proyectos", "name": "Proyectos en funcionamiento", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "CreativeWork", "name": "ShareDance", "url": "https://apps.apple.com/ar/app/sharedance/id6752260754", "image": "https://rodrigorodriguez.com.ar/sharedance.webp", "description": "Los alumnos consultan horarios, ven los cupos libres y reservan clases desde el celular. También pueden revisar sus inscripciones y los pases que les quedan."}}, {"@type": "ListItem", "position": 2, "item": {"@type": "CreativeWork", "name": "Zezen", "url": "https://www.zezen.app/", "image": "https://rodrigorodriguez.com.ar/zezen.webp", "description": "Una plataforma para elegir una rutina, registrar cada entrenamiento y seguir el progreso semanal, tanto en el gimnasio como por cuenta propia."}}, {"@type": "ListItem", "position": 3, "item": {"@type": "CreativeWork", "name": "Volver", "url": "https://play.google.com/store/apps/details?id=com.rodrigorodriguez.meditationtimer", "image": "https://rodrigorodriguez.com.ar/volver.webp", "description": "Un temporizador de meditación con una decisión sencilla al empezar. Elegís cuánto tiempo querés dedicarle a la práctica y comenzás la sesión."}}, {"@type": "ListItem", "position": 4, "item": {"@type": "CreativeWork", "name": "Viví Pehuajó", "url": "https://www.vivipehuajo.ar/", "image": "https://rodrigorodriguez.com.ar/pehuajo.webp", "description": "Una guía para vecinos y visitantes de Pehuajó. Reúne farmacias de turno, comercios, oportunidades de trabajo y eventos de la ciudad."}}]}]}</script>
+<link rel="canonical" href="https://rodrigorodriguez.com.ar/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23ff5823'/%3E%3Cpath d='M16 10L6 20l10 10m8-20 10 10-10 10' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:DM;src:url(dm.woff2);font-weight:100 1000;font-display:swap}
+*{box-sizing:border-box}html{scroll-behavior:smooth;--ink:#171715;--green:#c33c0a;--mint:#e4f8f0}body{margin:0;color:var(--ink);font:16px/1.55 DM,Arial,sans-serif}a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}button{border:0;background:none}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}.wrap{width:min(88%,1216px);margin:auto}header{border-bottom:1px solid #e1ebe8}nav,.logo,.btn,.actions,.flag,.note,.notice,footer,.links{display:flex;align-items:center}nav,footer{justify-content:space-between;min-height:86px}.logo{font-size:1.32rem;letter-spacing:-.055em;font-weight:780;gap:10px}.logo svg{width:39px;height:39px}.links{gap:36px;font-size:.96rem;font-weight:550}.links a:hover,summary:hover{color:var(--green)}.btn{justify-content:center;gap:10px;border-radius:11px;padding:16px 23px;font-weight:680;color:white;background:var(--green);transition:.2s}.btn:hover{background:#005f53;transform:translateY(-2px)}nav .btn{padding:12px 20px;font-size:.94rem}.secondary{background:white;color:var(--ink);border:1px solid #b9ceca}.secondary:hover{background:#eff9f5}.hero{display:grid;grid-template-columns:52% 45%;justify-content:space-between;align-items:center;padding:clamp(50px,5vw,78px) 0 6vw}.flag{gap:8px;color:var(--green);font-size:.92rem;font-weight:670;background:var(--mint);width:fit-content;padding:7px 14px;border-radius:30px}.flag svg,.note svg{width:18px;height:18px}h1,h2,h3,p{margin:0}h1{font-size:clamp(3rem,5.28vw,4.65rem);line-height:1.045;letter-spacing:-.063em;font-weight:720;margin:24px 0}em{font-style:normal;color:var(--green)}p{color:#50504d}.intro{max-width:495px;font-size:clamp(1.1rem,1.45vw,1.27rem);line-height:1.55}.actions{gap:14px;margin:32px 0 17px;flex-wrap:wrap}.note{font-size:.9rem;color:#526c6a;gap:8px}.note svg{color:var(--green)}figure{margin:0;position:relative}figure img{width:100%;aspect-ratio:1/1.04;object-fit:cover;display:block;border-radius:32px}.notice{position:absolute;bottom:7%;left:-7%;background:white;padding:16px 22px 16px 16px;border-radius:18px;box-shadow:0 10px 38px #0e39382b;gap:14px;font-weight:720;line-height:1.45}.notice small{display:block;font-weight:460;color:#526568;font-size:.88rem}.icon{display:grid;place-items:center;width:50px;height:50px;color:var(--green);background:#d4f6e8;border-radius:15px}.icon svg{width:26px;height:26px}.strip{background:#eff9f6}.features{display:grid;grid-template-columns:repeat(3,1fr);padding:48px 0;gap:5%}article{display:flex;gap:16px}article .icon{flex:none;background:#d9f2eb}h3{font-size:1.2rem;letter-spacing:-.035em;margin-bottom:5px}.split{display:grid;grid-template-columns:43% 50%;justify-content:space-between;padding:96px 0;align-items:center}h2{font-size:clamp(2rem,3.4vw,3.1rem);letter-spacing:-.055em;line-height:1.12;margin-bottom:20px}.split p{font-size:1.1rem}.tag{font-size:.82rem;font-weight:740;color:var(--green);letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}.chat{border-radius:23px;background:#eef5f2;overflow:hidden}.chatTop{background:#104b45;color:white;padding:17px 24px;display:flex;align-items:center;gap:12px;font-weight:670}.chatTop small{margin-left:auto;font-weight:450}.messages{padding:26px 24px 10px;min-height:195px}.bubble{background:white;padding:12px 16px;border-radius:4px 16px 16px;max-width:85%;width:fit-content;margin-bottom:10px}.mine{background:#c9f5dc;margin-left:auto;border-radius:16px 4px 16px 16px}.choices{padding:12px 24px 24px;display:flex;gap:8px;flex-wrap:wrap}.choices button{background:white;border:1px solid #8dbbb1;color:#006956;border-radius:24px;padding:9px 16px;font-weight:620}.choices button:hover{background:var(--mint)}#proceso{border-top:1px solid #dae6e2;align-items:start}details{border-bottom:1px solid #dae6e2;padding:19px 0}details:first-child{padding-top:0}summary{font-weight:650;font-size:1.12rem;list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px}summary::-webkit-details-marker{display:none}summary:after{content:'+';color:var(--green)}details[open] summary:after{content:'−'}details p{padding-top:12px}.contact{background:#103d3b;text-align:center;padding:64px 6%;color:white}.contact img{width:86px;height:86px;border-radius:50%;object-fit:cover;margin-bottom:16px}.contact p{color:#e1f1ec;max-width:570px;margin:auto;font-size:1.12rem}.contact .btn{margin:26px auto 0;width:fit-content;background:#a6f1d5;color:var(--ink)}footer{font-size:.9rem;gap:12px}
+@media(max-width:1050px){.links{gap:18px}.actions .btn{padding:14px}.features{gap:3%}article{display:block}article .icon{margin-bottom:12px}.hero{grid-template-columns:54% 43%}.notice{left:-4%}}
+@media(max-width:850px){.links{display:none}.hero,.split,.features{grid-template-columns:1fr;gap:36px}.wrap{width:min(89%,610px)}nav{min-height:74px}.hero{padding:42px 0 54px}h1{font-size:clamp(2.5rem,8.8vw,3.7rem);margin:20px 0}.intro{font-size:1.08rem}.actions{margin:24px 0 14px;gap:10px}.features,.split{padding:54px 0}article{display:flex}.notice{left:4%;bottom:4%;padding:12px 16px}figure img{aspect-ratio:1.1;border-radius:22px}.logo{font-size:1.08rem;gap:6px}.logo svg{width:31px}nav .btn{font-size:.85rem;padding:10px 12px}nav .btn svg{display:none}.messages{padding:18px 14px 0}.choices{padding:14px}.choices button{font-size:.9rem}.chatTop{padding:14px}.chatTop svg{display:none}footer{flex-wrap:wrap;padding:22px 0}}
+@media(max-width:480px){.actions .btn{font-size:.93rem;padding:13px 11px;gap:6px}.actions svg{width:18px}.flag{font-size:.84rem}.notice{font-size:.92rem}.notice small{font-size:.8rem}}
+@media(max-width:380px){.actions .btn{width:100%}.logo{font-size:.95rem}nav .btn{padding:9px}.chatTop small{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://rodrigorodriguez.com.ar/" />
-  <meta property="og:title" content="Secretaria Virtual para Médicos | Recuperá pacientes perdidos" />
-  <meta property="og:description" content="Menos inasistencias, más consultas. Agendás. Ellos confirman. No llegan. Y no te avisan. Agendá una reunión sin costo." />
-  <meta property="og:image" content="https://rodrigorodriguez.com.ar/assets/og-home.jpg" />
-  <meta property="og:locale" content="es_AR" />
+body{background:#faf9f6}header{border-color:#deddd9}.logo svg{color:#fa511b;width:34px}.btn{border-radius:50px;background:var(--ink);padding:16px 25px}.btn:hover{background:#383833}nav .btn{padding:12px 26px}.flag{background:none;padding:0;font:600 .85rem ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:#393935}.flag:before,.tag:before{content:"";width:27px;height:3px;display:inline-block;background:#ff531d;vertical-align:middle;margin-right:6px}h1{font-size:clamp(2.5rem,5.32vw,4.7rem);letter-spacing:-.07em;line-height:1.02;margin:28px 0}em{color:#e84610}.hero{grid-template-columns:55% 40%;padding:5vw 0 5.5vw}.intro{max-width:515px}.actions{margin:35px 0 0}.lead,.contact .btn{background:#ff5c24;color:#171410}.lead:hover,.contact .btn:hover{background:#ff7946}.secondary{border-color:#b9b9b1;background:transparent}.secondary:hover{background:#ecebe6}figure img{filter:grayscale(1) contrast(1.06);object-position:center 39%;aspect-ratio:1/1.09;border-radius:24px}.spark{position:absolute;width:22%;height:auto;top:9%;left:-11%;stroke:#ff551a;stroke-width:15;stroke-linecap:butt;transform:rotate(12deg)}.strip,.contact{background:#191918}.features{gap:3.5%;padding:54px 0}article{display:block;color:white}article .icon{display:block;color:#ff6b36;background:none;height:42px;margin:0}article svg{width:31px!important;height:31px!important}article p,.contact p{color:#cac9c5}h3{font-size:1.32rem;margin-bottom:10px}.example{width:fit-content;margin-top:24px}.tag{color:#43433f}.chat{background:#ebeae4}.chatTop{background:#252522}.mine{background:#ffdbca}.choices button{color:var(--ink);border-color:#bbb}.choices button:hover{background:#ffeadd}
+@media(min-width:851px) and (max-width:1050px){.btn{padding:14px 17px}.links{gap:14px}.logo{font-size:1.1rem}}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding:45px 0}.flag{font-size:.76rem}h1{font-size:clamp(2rem,10.35vw,4rem);margin:22px 0}.actions{margin-top:25px}.actions .btn{padding:14px 18px}figure img{aspect-ratio:1.15;object-position:center 41%}.spark{width:17%;left:-5%}.logo{font-size:1.05rem}nav .btn{padding:10px 16px}.features{gap:32px}}
+@media(max-width:500px){.actions .btn{font-size:.875rem;padding:13px 12px}.actions{gap:8px}.logo svg{width:25px}.logo{font-size:.98rem}nav .btn{padding:9px 14px}.spark{left:-4%}}
+@media(max-width:380px){.actions .btn{width:100%}nav .btn{padding:9px}.logo{font-size:.9rem}}
+@media(max-width:500px){.wide{display:none}.actions .btn{width:auto;padding:13px 15px}.actions{gap:8px}}@media(max-width:350px){.actions .btn{padding:12px 10px}}
+h1{font-size:clamp(2.3rem,5.18vw,4.55rem)}
+.intro{max-width:530px}
+.chooser{display:grid;grid-template-columns:46% 47%;justify-content:space-between;color:white;padding:76px 0;align-items:center}
+.chooser h2{font-size:clamp(2rem,3.25vw,3rem);margin-bottom:26px}
+.options{display:grid;gap:5px}
+.options button{display:flex;align-items:center;text-align:left;gap:14px;padding:16px 18px;border-radius:12px;font-size:1.13rem;font-weight:560;color:#dfdfdb}
+.options button:hover{background:#292927}
+.options button[aria-pressed=true]{background:#343432;color:white}
+.options button:after{content:"";margin-left:auto;width:15px;height:15px;border-radius:50%;border:1px solid #999;flex:none}
+.options button[aria-pressed=true]:after{background:#ff662e;box-shadow:inset 0 0 0 3px #343432;border-color:#ff662e}
+.options svg,.answer .tag{color:#ff774b}
+.answer h3{font-size:clamp(1.9rem,2.6vw,2.55rem);line-height:1.12;letter-spacing:-.045em}
+.answer p{color:#d7d7d4;font-size:1.12rem;margin:18px 0 26px;max-width:490px}
+.answer a{width:fit-content}
+:focus-visible{outline:3px solid #ee672f;outline-offset:5px}
+@media(max-width:850px){h1{font-size:clamp(1.95rem,10vw,3.85rem)}.chooser{grid-template-columns:1fr;gap:36px;padding:50px 0}.options button{font-size:1rem;padding:13px 10px;gap:10px}.answer .btn{padding:14px 18px}.answer p{font-size:1.05rem}.hero{padding:38px 0}.chooser h2{margin-bottom:18px}}
+@media(max-width:365px){.options button,.answer .btn{font-size:.92rem}.actions .btn{font-size:.82rem}}
 
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:url" content="https://rodrigorodriguez.com.ar/" />
-  <meta name="twitter:title" content="Secretaria Virtual para Médicos | Recuperá pacientes perdidos" />
-  <meta name="twitter:description" content="Menos inasistencias, más consultas. Agendás. Ellos confirman. No llegan. Y no te avisan. Agendá una reunión sin costo." />
-  <meta name="twitter:image" content="https://rodrigorodriguez.com.ar/assets/og-home.jpg" />
+h1{font-size:clamp(2.8rem,5.8vw,5rem);line-height:.99;margin:22px 0}
+.intro{max-width:535px;font-size:clamp(1.05rem,1.4vw,1.22rem)}
+.hero{padding:clamp(44px,4vw,70px) 0 clamp(50px,5vw,80px)}
+.actions{margin-top:28px}
+.chooser{padding:66px 0 76px;grid-template-columns:48% 45%}
+.chooser h2{grid-column:1/-1;font-size:clamp(2.1rem,3.5vw,3.25rem);margin-bottom:36px}
+.options button{font-size:1.06rem;padding:13px 15px;scroll-margin-top:12px}
+.answer{align-self:center}
+.answer p{margin-bottom:30px}
+:focus-visible{outline-offset:3px}
+@media(max-width:850px){
+.hero{padding:36px 0 44px;gap:32px}h1{font-size:clamp(2.6rem,11.7vw,4.45rem)}
+.chooser{grid-template-columns:1fr;padding:46px 0;gap:0}.chooser h2{margin-bottom:24px}
+.options button{font-size:1rem;padding:14px 10px;gap:10px}
+.answer{padding:18px 10px 28px}.answer p{margin:14px 0 22px;font-size:1rem}.answer h3{font-size:1.7rem}
+.actions .btn{font-size:.92rem;padding:14px 16px}
+}
+@media(max-width:460px){.actions .btn{padding:13px 12px;font-size:.875rem}.actions{gap:8px}.actions .lead{gap:6px}}
+@media(max-width:375px){.actions .btn{width:100%}.answer .btn{font-size:.9rem}}
+:root{--out:cubic-bezier(.23,1,.32,1);--sweep:cubic-bezier(.65,0,.35,1)}
+.line{display:block;overflow:hidden;margin:-.14em -.08em;padding:.14em .08em}
+.line>span{display:block}
+h1{position:relative;margin-bottom:41px}
+h1 em{display:inline-block;position:relative}
+.ink{position:absolute;width:99%;height:24%;left:1%;top:108%;stroke:#ff5b22;stroke-width:5;overflow:visible}
+.line:last-child{padding-bottom:.36em;margin-bottom:-.36em}
+figure{isolation:isolate}
+.portrait{overflow:hidden;border-radius:24px;background:#ff5c24}
+figure .portrait img{border-radius:0}
+.spark{pointer-events:none;rotate:var(--turn,0deg)}
+.route{width:119%;height:auto;left:-10%;bottom:6%;position:absolute;overflow:visible;pointer-events:none;stroke-width:1.4;stroke:#ff581c}
+.route .plane{fill:#ff581c;stroke:#191918;stroke-width:1}
+.replay{display:grid;place-items:center;position:absolute;bottom:15px;left:15px;width:44px;height:44px;color:#fff;background:#171715;border-radius:50%;transition:background .2s}
+.replay:hover{background:#a93408}
+.replay svg{width:19px}
+.links a{position:relative}
+.links a:after{content:'';position:absolute;bottom:-5px;left:0;right:0;height:2px;background:#fa531d;transform:scaleX(0);transform-origin:left}
+.options button{transition:background-color .2s,color .2s}
+.btn{transition:transform .2s var(--out),background-color .2s}
+@media(max-width:850px){.route{left:-5%;width:109%}.replay{bottom:10px;left:10px}.portrait{border-radius:21px}h1{margin-bottom:32px}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes typeset{from{transform:translateY(116%) rotate(3deg);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes openPhoto{from{clip-path:inset(0 0 100% 0 round 24px)}to{clip-path:inset(0 0 0% 0 round 24px)}}
+@keyframes turn{from{transform:rotate(-175deg) scale(.36);opacity:0}to{transform:rotate(12deg) scale(1);opacity:1}}
+@keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes takeoff{0%{offset-distance:0;opacity:0}10%{opacity:1}100%{offset-distance:100%}}
+@keyframes message{from{opacity:0;transform:translateY(6px) scale(.96)}}
+.show .line>span{animation:typeset .75s var(--out) both}
+.show .line:nth-child(2)>span{animation-delay:.1s}
+.show .line:nth-child(3)>span{animation-delay:.2s}
+.show .ink path{stroke-dasharray:1;animation:trace .55s var(--sweep) .6s both}
+.show .portrait{animation:openPhoto .8s var(--out) both}
+.show .portrait img{animation:openPhoto .8s var(--out) .12s both}
+.show .spark{animation:turn 1.1s var(--out) .28s both}
+.show .intro,.show .actions,.show .replay{animation:rise .6s var(--out) .32s both}
+.show .actions{animation-delay:.42s}
+.show .replay{animation-delay:.8s}
+.show .flight{stroke-dasharray:1;animation:trace 1.4s var(--sweep) .45s both}
+@supports (offset-path:path('M0 0L1 1')){
+.plane{offset-path:path('M4 58 C30 91 91 80 109 62 C125 46 95 42 99 64 C104 97 186 77 214 25');offset-rotate:auto;offset-distance:100%;offset-anchor:50% 50%;transform-box:fill-box}
+.show .plane{animation:takeoff 1.4s var(--sweep) .45s both}
+}
+@supports not (offset-path:path('M0 0L1 1')){.plane{transform:translate(214px,25px) rotate(-60deg)}}
+.bubble{animation:message .25s var(--out) both;transform-origin:bottom left}
+.bubble.mine{transform-origin:bottom right}
+.mine+.bubble{animation-delay:.15s}
+details[open] p{animation:rise .25s var(--out)}
+.btn:active,.replay:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){
+.links a:after,.options button svg,.replay svg{transition:transform .25s var(--out)}
+.links a:hover:after{transform:scaleX(1)}
+.options button:hover svg{transform:rotate(-10deg) scale(1.12)}
+.replay:hover svg{transform:rotate(-55deg)}
+}
+}
+@media(prefers-reduced-motion:reduce){.route .plane{transform:translate(214px,25px) rotate(-60deg)}.replay{display:none}*{transition:none!important}.btn:hover{transform:none}}
+#proyectos{padding:84px 0 36px}
+.workgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 38px;margin-top:38px}
+.workgrid article{display:flex;flex-direction:column;gap:0;color:var(--ink);align-items:stretch}
+.workgrid article p{color:#4d4c49;max-width:490px;font-size:1.08rem;margin:0 0 20px}
+.workgrid h3{font-size:clamp(1.65rem,2.7vw,2.4rem);margin:20px 0 4px;letter-spacing:-.05em}
+.cover{width:100%;aspect-ratio:1.46;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;border-radius:22px;padding:0;cursor:zoom-in}
+.cover img{display:block;width:auto;height:91%;max-width:90%;object-fit:contain;transition:scale .4s var(--out)}
+.cover:after{content:'+';position:absolute;right:16px;bottom:16px;color:white;background:#191918;line-height:38px;border-radius:50%;width:38px;font-size:1.55rem}
+@media(hover:hover){.cover:hover img{scale:1.04}}
+.sharedance{background:linear-gradient(130deg,#232550,#3d729c 58%,#6dd5d3)}
+.sharedance img{height:126%;align-self:flex-start;margin-top:7%;border:5px solid #15151c;border-radius:12% / 6%;transform:rotate(-8deg);box-shadow:1px 18px 42px #10123f77}
+.volver{background:radial-gradient(circle at 72% 130%,#b46643 0 30%,#d58b67 30.2% 41%,#edb186 41.2% 50%,#fbdfbe 50.2%)}
+.volver img{transform:rotate(7deg);filter:drop-shadow(5px 10px 15px #54241033)}
+.zezen{background:#e4edff}.cover.zezen img{height:100%;max-width:100%;mask-image:linear-gradient(to right,transparent,#000 16%,#000 84%,transparent)}
+.pehuajo{background:#f4e3c3}.pehuajo img{height:95%}
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
+.stores a{font-size:.94rem;font-weight:670;border-bottom:2px solid #ff5c24;padding:3px 0}
+.stores a:hover,footer button:hover{color:#ae340b}
+dialog{border:0;padding:0;border-radius:18px;max-width:94vw;color:inherit;background:#faf9f6}
+dialog::backdrop{background:#100e0dd9}
+#light img{display:block;max-width:90vw;max-height:74dvh;margin:auto;object-fit:contain}
+#light div{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;gap:15px;font-weight:650}
+#light button{padding:9px 14px;background:#191918;color:white;border-radius:22px}
+#privacy{padding:24px;width:min(92%,470px);position:fixed;inset:auto 20px 20px auto;box-shadow:0 8px 56px #17171530;border:1px solid #d9d6d1;z-index:5}
+#privacy p{margin:9px 0 16px;color:#414141;font-size:1rem}
+#privacy div{display:flex;gap:10px}
+#privacy .btn{font-size:.95rem;padding:10px 19px}
+footer button{text-decoration:underline;text-underline-offset:3px;padding:10px 0}
+@media(max-width:850px){#proyectos{padding:52px 0 0}.workgrid{grid-template-columns:1fr;gap:38px;margin-top:22px}.workgrid article p{font-size:1rem}.workgrid h3{margin-top:12px}.workgrid .cover{border-radius:16px}#privacy{bottom:12px;right:4%;padding:18px}footer{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.cover img{transition:none}}
+.pehuajo img{clip-path:circle(46.2%);mix-blend-mode:multiply}
+.volver img{border-radius:13% / 6.5%;box-shadow:3px 11px 24px #48280d24}
+@media(min-width:851px) and (max-width:960px){nav .btn{padding:10px 14px}.links{gap:12px;font-size:.9rem}}
+</style></head><body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="brand" viewBox="0 0 40 40"><path d="M11 11 2 20l9 9m18-18 9 9-9 9M24 5 16 35" stroke-width="4"/></symbol>
+<symbol id="app" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M6 6.5h.2m3 0h.2M7 13l-2 2 2 2m5-4 2 2-2 2"/></symbol>
+<symbol id="flow" viewBox="0 0 24 24"><rect x="2" y="2" width="7" height="7" rx="2"/><rect x="15" y="15" width="7" height="7" rx="2"/><path d="M9 5.5h6a3 3 0 0 1 0 6H9a3.5 3.5 0 0 0 0 7h6"/></symbol>
+<symbol id="join" viewBox="0 0 24 24"><path d="m10 14 4-4M8 10l-4 4a4.25 4.25 0 0 0 6 6l4-4m2-2 4-4a4.25 4.25 0 0 0-6-6l-4 4"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M4 17a10 10 0 1 1 3 3L2 22z"/><path fill="currentColor" stroke="none" d="M8 6.6q1-.4 1.4.4l1.1 2.5q.2.5-1 1.8 1.3 2.4 3.9 3.4l1.2-1.5q.3-.3.8-.1l2.6 1.2q.5.3.1 1.5-.8 2.5-4.2 1.6-5.5-1.8-7.2-6.8Q6 8 8 6.6"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></symbol>
+<symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="msg" viewBox="0 0 24 24"><path d="M4 17a9.5 9.5 0 1 1 4 3l-6 2zM8 10h8m-8 4h5"/></symbol>
+<symbol id="idea" viewBox="0 0 24 24"><path d="M9 17c0-3-4-4-4-9a7 7 0 0 1 14 0c0 5-4 6-4 9zM10 21h4"/></symbol>
+<symbol id="ia" viewBox="0 0 24 24"><path d="M10 4Q10 12 2 13Q10 14 10 22Q11 14 18 13Q11 12 10 4ZM19 2v6m-3-3h6"/></symbol>
+<symbol id="upgrade" viewBox="0 0 24 24"><path d="M4 10A8 8 0 0 1 18 6l2 2V3m0 5h-5M20 14A8 8 0 0 1 6 18l-2-2v5m0-5h5"/></symbol>
+</svg>
+<header><nav class="wrap"><a class="logo" href="#"><svg><use href="#brand"/></svg>Rodrigo Rodriguez</a><div class="links"><a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#demo">Ver demo</a><a href="#proceso">Cómo trabajo</a></div><a class="btn" href="#contacto">Contacto</a></nav></header>
+<main><section class="wrap hero show"><div>
+<div class="flag">Especialista en software</div>
+<h1 aria-label="Tecnología para hacer crecer tu negocio."><span class="line"><span>Tecnología para</span></span> <span class="line"><span>hacer crecer</span></span> <span class="line"><span><em>tu negocio.<svg class="ink" aria-hidden="true" viewBox="0 0 330 20" preserveAspectRatio="none"><path pathLength="1" d="M2 14 Q127 -3 323 7 Q279 8 219 17"/></svg></em></span></span></h1>
+<p class="intro">Soy Rodrigo Rodriguez. Desarrollo aplicaciones, sistemas a medida y soluciones con inteligencia artificial. Te acompaño desde la primera idea hasta la puesta en marcha.</p>
+<div class="actions"><a class="btn lead" href="https://wa.me/5492477614405?text=Hola%20Rodrigo%2C%20quiero%20contarte%20sobre%20un%20proyecto%20de%20software." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Contame tu proyecto</a><a class="btn secondary" href="#proyectos">Ver proyectos</a></div></div>
+<figure><div class="portrait"><img src="rodrigo.jpg" alt="Rodrigo Rodriguez trabajando con su computadora"></div><svg class="spark" aria-hidden="true" viewBox="0 0 100 100"><path d="M50 1v98M1 50h98M15 15l70 70M15 85l70-70"/></svg><svg class="route" aria-hidden="true" viewBox="0 0 224 100">
+<path class="flight" pathLength="1" d="M4 58 C30 91 91 80 109 62 C125 46 95 42 99 64 C104 97 186 77 214 25"/>
+<g class="plane"><path d="M-10 -7 11 0 -10 7 -6 0Z"/><path d="M-6 0H10"/></g></svg>
+<button class="replay" type="button" title="Repetir animación" aria-label="Repetir animación de portada"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 .8 6"/></svg></button></figure></section>
+<section class="strip" id="servicios">
+<div class="wrap chooser">
+<h2>¿En qué puedo ayudarte?</h2>
+<div class="options" role="group" aria-label="Elegí lo que querés hacer"><button aria-pressed="true" aria-controls="solucion"><svg><use href="#idea"/></svg>Tengo una idea para un producto</button>
+<button aria-pressed="false" aria-controls="solucion"><svg><use href="#app"/></svg>Quiero desarrollar una app</button>
+<button aria-pressed="false" aria-controls="solucion"><svg><use href="#flow"/></svg>Quiero conectar sistemas y automatizar tareas</button>
+<button aria-pressed="false" aria-controls="solucion"><svg><use href="#ia"/></svg>Quiero incorporar inteligencia artificial</button>
+<button aria-pressed="false" aria-controls="solucion"><svg><use href="#upgrade"/></svg>Necesito mejorar un sistema existente</button>
+<button aria-pressed="false" aria-controls="solucion"><svg><use href="#msg"/></svg>Busco asesoramiento tecnológico</button>
+</div>
+<div class="answer" id="solucion"><div aria-live="polite" aria-atomic="true">
+<div class="tag">Desarrollo de producto</div><h3>De la idea al primer prototipo</h3><p>Definimos quién lo va a usar y qué necesita hacer. Armo un prototipo para que puedas mostrarlo a posibles clientes y decidir qué incluir en la primera versión.</p></div>
+<a class="btn lead" id="ask" target="_blank" rel="noopener" href="https://wa.me/5492477614405?text=Hola%20Rodrigo%2C%20tengo%20una%20idea%20para%20un%20producto%20digital.%20%C2%BFPodemos%20hablar%20de%20c%C3%B3mo%20probarla%3F"><svg><use href="#wa"/></svg>Consultar por WhatsApp</a>
+</div></div></section>
+<section class="wrap" id="proyectos"><div class="tag">Portfolio</div><h2>Proyectos en funcionamiento</h2><div class="workgrid"><article id="sharedance"><button type="button" class="cover sharedance" data-caption="ShareDance · Reservas de clases de baile" aria-label="Ampliar imagen de ShareDance" aria-haspopup="dialog"><img src="sharedance.webp" width="670" height="1450" loading="lazy" decoding="async" alt="Inicio de ShareDance con clases de baile, cupos e inscripciones"></button><h3>ShareDance</h3><p>Los alumnos consultan horarios, ven los cupos libres y reservan clases desde el celular. También pueden revisar sus inscripciones y los pases que les quedan.</p><div class="stores"><a href="https://apps.apple.com/ar/app/sharedance/id6752260754" aria-label="App Store · ShareDance" target="_blank" rel="noopener noreferrer">App Store</a><a href="https://play.google.com/store/apps/details?id=com.sharedance" aria-label="Google Play · ShareDance" target="_blank" rel="noopener noreferrer">Google Play</a></div></article>
+<article id="zezen"><button type="button" class="cover zezen" data-caption="Zezen · Rutinas de entrenamiento" aria-label="Ampliar imagen de Zezen" aria-haspopup="dialog"><img src="zezen.webp" width="960" height="1200" loading="lazy" decoding="async" alt="Pantalla de inicio de Zezen con rutinas y seguimiento de actividad"></button><h3>Zezen</h3><p>Una plataforma para elegir una rutina, registrar cada entrenamiento y seguir el progreso semanal, tanto en el gimnasio como por cuenta propia.</p><div class="stores"><a href="https://www.zezen.app/" aria-label="Visitar Zezen · Zezen" target="_blank" rel="noopener noreferrer">Visitar Zezen</a></div></article>
+<article id="volver"><button type="button" class="cover volver" data-caption="Volver · Diseño del temporizador" aria-label="Ampliar imagen de Volver" aria-haspopup="dialog"><img src="volver.webp" width="600" height="1200" loading="lazy" decoding="async" alt="Diseño de la pantalla de Volver para elegir la duración de la meditación"></button><h3>Volver</h3><p>Una app de meditación para hacer una pausa. Podés elegir una sesión de 5, 10 o 15 minutos o ajustar el temporizador a tu ritmo.</p><div class="stores"><a href="https://play.google.com/store/apps/details?id=com.rodrigorodriguez.meditationtimer" aria-label="Google Play · Volver" target="_blank" rel="noopener noreferrer">Google Play</a></div></article>
+<article id="pehuajo"><button type="button" class="cover pehuajo" data-caption="Viví Pehuajó · Identidad de la guía local" aria-label="Ampliar imagen de Viví Pehuajó" aria-haspopup="dialog"><img src="pehuajo.webp" width="900" height="900" loading="lazy" decoding="async" alt="Emblema de Viví Pehuajó con la iglesia y los campos de la zona"></button><h3>Viví Pehuajó</h3><p>Una guía para vecinos y visitantes de Pehuajó. Reúne farmacias de turno, comercios, oportunidades de trabajo y eventos de la ciudad.</p><div class="stores"><a href="https://www.vivipehuajo.ar/" aria-label="Visitar Viví Pehuajó · Viví Pehuajó" target="_blank" rel="noopener noreferrer">Visitar Viví Pehuajó</a></div></article>
+</div></section><dialog id="light" aria-label="Imagen del proyecto"><img alt=""><div><strong></strong><button autofocus>Cerrar</button></div></dialog><section class="wrap split" id="demo"><div><div class="tag">Proyecto destacado</div><h2>Secretaria virtual para consultorios</h2><p>Una automatización de WhatsApp para confirmar turnos y detectar cancelaciones a tiempo. Probá la simulación como paciente y elegí qué responder.</p><a class="btn example" href="https://wa.me/5492477614405?text=Hola%20Rodrigo%2C%20vi%20la%20demo%20de%20turnos%20y%20quiero%20automatizar%20consultas%20en%20mi%20negocio." target="_blank" rel="noopener">Quiero algo similar</a></div>
+<div class="chat"><div class="chatTop"><svg><use href="#msg"/></svg>Consultorio Central <small>Simulación</small></div><div class="messages" aria-live="polite"></div><div class="choices"></div></div></section>
+<section class="wrap split" id="proceso"><div><div class="tag">Cómo trabajo</div><h2>De la primera charla a la puesta en marcha.</h2></div><div>
+<details open><summary>Definir el objetivo</summary><p>Contame qué querés crear o mejorar, quién lo va a usar y cómo sabríamos que funciona. Con eso podemos elegir por dónde empezar.</p></details>
+<details><summary>Definir alcance y presupuesto</summary><p>Te propongo una primera versión con funciones, plazos y costos claros. Decidimos juntos qué hace falta ahora y qué puede esperar.</p></details>
+<details><summary>Probar y lanzar</summary><p>Te muestro avances para que puedas probarlos con quienes van a usar el producto. Ajustamos los detalles y te acompaño en el lanzamiento.</p></details></div></section>
+<section class="contact" id="contacto"><h2>¿Hablamos de tu proyecto?</h2><p>Podés empezar con una idea, una duda o algo que quieras mejorar. Escribime por WhatsApp y lo vemos juntos.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/5492477614405?text=Hola%20Rodrigo%2C%20te%20contacto%20desde%20tu%20web.%20Quiero%20consultarte%20por%20un%20proyecto%20de%20software."><svg><use href="#wa"/></svg>Escribime al 2477 614405</a></section></main>
+<footer class="wrap"><span>© Rodrigo Rodriguez · Argentina</span><button id="settings" type="button">Preferencias de analítica</button><a href="#">Volver al inicio</a></footer><dialog id="privacy" aria-labelledby="privacytitle"><h3 id="privacytitle">¿Me ayudás a mejorar la web?</h3><p>Con tu permiso, uso Google Analytics para medir qué proyectos se ven y qué enlaces se abren. No leo tus mensajes de WhatsApp. Podés cambiar tu elección al pie de la página.</p><div><button value="no" class="btn secondary">Rechazar</button><button value="yes" class="btn">Aceptar</button></div></dialog>
+<script>
+const options=document.querySelectorAll('.options button'),answer=document.querySelector('.answer');
+const cases=[
+  [
+    "Desarrollo de producto",
+    "De la idea al primer prototipo",
+    "Definimos quién lo va a usar y qué necesita hacer. Armo un prototipo para que puedas mostrarlo a posibles clientes y decidir qué incluir en la primera versión.",
+    "tengo una idea para un producto digital. ¿Podemos hablar de cómo probarla?"
+  ],
+  [
+    "Aplicaciones web y móviles",
+    "Una app pensada para tus usuarios",
+    "Diseño y desarrollo aplicaciones para celulares y navegadores. Por ejemplo, una plataforma donde tus clientes puedan reservar, pagar y consultar el estado de sus pedidos.",
+    "quiero desarrollar una aplicación. ¿Podemos revisar las funciones y el presupuesto?"
+  ],
+  [
+    "Integración y automatización",
+    "Tus herramientas trabajando juntas",
+    "Conecto las herramientas que ya usás. Por ejemplo, una venta en tu tienda puede actualizar el inventario, generar la factura y avisarle al equipo de despacho.",
+    "me interesa conectar los sistemas de mi negocio y automatizar tareas."
+  ],
+  [
+    "Inteligencia artificial",
+    "Una prueba con un caso concreto",
+    "Elegimos una tarea, como clasificar consultas o buscar respuestas en documentos internos. Probamos con ejemplos reales y revisamos la precisión, el costo y cuándo hace falta intervención humana.",
+    "quiero evaluar si la inteligencia artificial puede ayudar a mi negocio."
+  ],
+  [
+    "Evolución de software",
+    "Mejoras sobre lo que ya funciona",
+    "Reviso tu aplicación, identifico qué la vuelve lenta o difícil de usar y te propongo mejoras por etapas. También puedo sumar funciones o modernizar la interfaz.",
+    "necesito mejorar un sistema que ya está funcionando. ¿Podemos revisarlo?"
+  ],
+  [
+    "Consultoría tecnológica",
+    "Una segunda opinión antes de invertir",
+    "Si estás evaluando presupuestos o dudás entre comprar una herramienta y desarrollar la tuya, comparo las opciones con vos según su costo, sus límites y el mantenimiento que requieren.",
+    "busco asesoramiento para tomar una decisión tecnológica. ¿Coordinamos una charla?"
+  ]
+];
+function selectCase(i){
+ const [tag,title,body,msg]=cases[i];
+ options.forEach((b,n)=>b.setAttribute('aria-pressed',String(i===n)));
+ answer.querySelector('.tag').textContent=tag;
+ answer.querySelector('h3').textContent=title;
+ answer.querySelector('p').textContent=body;
+ document.querySelector('#ask').href='https://wa.me/5492477614405?text='+encodeURIComponent('Hola Rodrigo, '+msg);
+}
+options.forEach((b,i)=>b.onclick=()=>{
+ if(b.getAttribute("aria-pressed")==="true")return;
+ selectCase(i);
+ if(matchMedia('(max-width:850px)').matches) {
+   b.after(answer);
+   if(answer.getBoundingClientRect().bottom>innerHeight) b.scrollIntoView({block:'start'});
+ }
+ enter(answer);
+});
+const small=matchMedia('(max-width:850px)');
+function placeAnswer(){
+ if(small.matches)document.querySelector('.options [aria-pressed=true]').after(answer);
+ else document.querySelector('.chooser').append(answer);
+}
+small.addEventListener('change',placeAnswer);
+selectCase(0);placeAnswer();
+const hero=document.querySelector('.hero'), motion=matchMedia('(prefers-reduced-motion: reduce)');
+const curve='cubic-bezier(.23,1,.32,1)';
+function replay(){
+ if(motion.matches)return;
+ hero.classList.remove('show');
+ void hero.offsetWidth;
+ hero.classList.add('show');
+}
+document.querySelector('.replay').onclick=replay;
+window.addEventListener('replayHero',replay);
+function enter(node,delay=0,duration=250){
+ if(motion.matches||!node.animate)return;
+ node._arrival?.cancel();
+ node._arrival=node.animate([{transform:'translateY(14px)',opacity:0},{transform:'translateY(0)',opacity:1}],{duration,delay,easing:curve,fill:'backwards'});
+}
+if('IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>{
+   for(const entry of entries)if(entry.isIntersecting){
+     const el=entry.target;
+     observer.unobserve(el);
+     if(el.matches('.options')) options.forEach((b,i)=>enter(b,i*45,420));
+     else enter(el,0,520);
+   }
+ },{threshold:0.05});
+ document.querySelectorAll('.chooser h2,.options,.split>div,.contact h2,.contact p').forEach(el=>observer.observe(el));
+}
+const spark=hero.querySelector('.spark');
+let pending=false;
+function onScroll(){
+ if(pending||motion.matches)return;
+ pending=true;
+ requestAnimationFrame(()=>{
+   const rect=hero.getBoundingClientRect();
+   if(rect.bottom>0)spark.style.setProperty('--turn',Math.round(scrollY*.32)+'deg');
+   pending=false;
+ });
+}
+window.addEventListener('scroll',onScroll,{passive:true});
+motion.addEventListener('change',()=>{spark.style.removeProperty('--turn');answer._arrival?.cancel()});
 
-  <meta name="keywords" content="secretaria virtual médicos, reducir inasistencias turnos, automatización consultorio médico, chatbot médico argentina" />
-  <meta name="geo.region" content="AR" />
-  <meta name="geo.placename" content="Argentina" />
-  <meta name="language" content="Spanish" />
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Rodrigo Rodriguez - Secretaria Virtual para Médicos",
-    "description": "Menos inasistencias, más consultas. Agendás. Ellos confirman. No llegan. Y no te avisan. Agendá una reunión sin costo.",
-    "url": "https://rodrigorodriguez.com.ar",
-    "telephone": "+54-9-2477-614405",
-    "email": "rodrigo.desarrollador@gmail.com",
-    "priceRange": "$$",
-    "address": { "@type": "PostalAddress", "addressCountry": "AR" },
-    "areaServed": { "@type": "Country", "name": "Argentina" },
-    "serviceType": ["Automatización WhatsApp para consultorios médicos", "Reducción de inasistencias", "Confirmación automática de turnos"],
-    "offers": {
-      "@type": "Offer",
-      "name": "Reunión sin costo Secretaria Virtual Médica",
-      "description": "Reunión sin costo de 20 minutos para consultorios médicos. Sin tarjeta de crédito.",
-      "price": "0",
-      "priceCurrency": "ARS",
-      "availability": "https://schema.org/InStock"
-    }
-  }
-  </script>
+const logBox=document.querySelector('.messages'),choices=document.querySelector('.choices');
+function bubble(text,mine=false){let item=document.createElement('div');item.className='bubble'+(mine?' mine':'');item.textContent=text;logBox.append(item)}
+function option(text,action){let b=document.createElement('button');b.textContent=text;b.onclick=()=>{choices.replaceChildren();action(text);choices.firstChild.focus({preventScroll:true})};choices.append(b)}
+function start(){logBox.replaceChildren();bubble('¡Hola, Sofía! Te recordamos que mañana a las 10:30 tenés turno con la Dra. Pérez. ¿Confirmás tu asistencia?');
+option('Sí, confirmo',t=>end(t,'¡Gracias, Sofía! Tu turno quedó confirmado. Te esperamos mañana a las 10:30.'));
+option('No puedo ir',t=>{bubble(t,true);bubble('Gracias por avisar. ¿Querés que recepción te contacte para buscar otro horario?');option('Sí, por favor',t=>end(t,'Perfecto, recepción te va a escribir para coordinar un nuevo turno.'));option('No, gracias',t=>end(t,'Entendido, Sofía. Cuando quieras pedir otro turno, escribinos por acá.'))})}
+function end(t,r){bubble(t,true);bubble(r);option('Volver a probar',start)}start()
+</script><script>
+const light=document.querySelector('#light');
+document.querySelectorAll('.cover').forEach(btn=>btn.addEventListener('click',()=>{
+ const image=btn.querySelector('img');
+ light.querySelector('img').src=image.src;
+ light.querySelector('img').alt=image.alt;
+ light.querySelector('strong').textContent=btn.dataset.caption;
+ light.showModal();
+}));
+light.querySelector('button').onclick=()=>light.close();
+light.addEventListener('click',e=>{if(e.target===light)light.close()});
+const measurement='G-78JG3Y66YB', privacy=document.querySelector('#privacy');
+const prod=location.protocol==='https:'&&['rodrigorodriguez.com.ar','www.rodrigorodriguez.com.ar'].includes(location.hostname)&&window===window.top;
+const consentKey='rr-stats-v1';
+let enabled=false,loaded=false;
+function emit(name,props={}){
+ if(enabled)window.gtag('event',name,props);
+}
+function decide(allow,save){
+ if(save)try{localStorage.setItem(consentKey,allow?'yes':'no')}catch{}
+ privacy.close();
+ enabled=allow&&prod;
+ window['ga-disable-'+measurement]=!enabled;
+ if(!enabled){
+   if(loaded)document.cookie.split(';').forEach(entry=>{
+    const k=entry.split('=')[0].trim();
+    if(/^_ga($|_)/.test(k))for(const domain of ['', ';domain=rodrigorodriguez.com.ar'])document.cookie=k+'=;max-age=0;path=/'+domain;
+   });
+   return;
+ }
+ if(loaded)return;
+ loaded=true;
+ window.dataLayer=window.dataLayer||[];
+ window.gtag=function(){window.dataLayer.push(arguments)};
+ gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_personalization:'denied',ad_user_data:'denied'});
+ gtag('js',new Date());
+ gtag('config',measurement,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname});
+ const tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id='+measurement;document.head.append(tag);
+}
+const settings=document.querySelector('#settings');
+if(prod){
+ let state;try{state=localStorage.getItem(consentKey)}catch{}
+ if(state==='yes')decide(true,false);
+ else if(state!=='no')privacy.show();
+ settings.onclick=()=>privacy.show();
+ privacy.querySelectorAll('button').forEach(btn=>btn.onclick=()=>decide(btn.value==='yes',true));
+}else settings.hidden=true;
+const serviceNames=['producto','aplicaciones','integracion','ia','evolucion','consultoria'];
+document.addEventListener('click',e=>{
+ const el=e.target.closest('a,button');if(!el||!enabled)return;
+ const section=el.closest('section')?.id||'portada';
+ if(el.matches('a[href^="https://wa.me/"]')){
+  const props={ubicacion:section};
+  if(el.id==='ask')props.servicio=serviceNames[Array.from(options).findIndex(b=>b.getAttribute('aria-pressed')==='true')];
+  emit('click_whatsapp',props);
+ }
+ if(el.closest('article'))emit(el.matches('button')?'ampliar_proyecto':'abrir_proyecto',{proyecto:el.closest('article').id,destino:el.hostname||'galeria'});
+ if(el.matches('.options button'))emit('elegir_servicio',{servicio:serviceNames[Array.from(options).indexOf(el)]});
+ if(el.matches('.choices button'))emit('click_demo',{paso:el.textContent==='Volver a probar'?'reinicio':'respuesta'});
+},true);
+if('IntersectionObserver' in window){
+ const viewed=new IntersectionObserver(entries=>entries.forEach(e=>{
+ if(e.isIntersecting&&enabled){emit('ver_proyecto',{proyecto:e.target.id});viewed.unobserve(e.target)}
+ }),{threshold:.55});
+ document.querySelectorAll('.workgrid article').forEach(card=>viewed.observe(card));
+ document.getElementById('privacy').addEventListener('close',()=>{if(enabled)document.querySelectorAll('.workgrid article').forEach(card=>{viewed.unobserve(card);viewed.observe(card)})});
+}
 
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏥</text></svg>" />
-
-  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
-  <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
-  <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
-  <link rel="dns-prefetch" href="https://connect.facebook.net" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-  <link rel="preload" href="css/base.css" as="style" />
-  <link rel="preload" href="css/main.css" as="style" />
-
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-78JG3Y66YB"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-78JG3Y66YB');
-  </script>
-
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '2171795843596902');
-    fbq('track', 'PageView');
-  </script>
-  <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=2171795843596902&ev=PageView&noscript=1"
-  /></noscript>
-
-  <link rel="stylesheet" href="css/base.css" />
-  <link rel="stylesheet" href="css/main.css" />
-  <link rel="stylesheet" href="css/home.css" />
-  <link rel="stylesheet" href="css/bot-landing.css" />
-  <link rel="stylesheet" href="css/responsive.css" />
-
-  <style>
-    .section--problems { background: linear-gradient(180deg, var(--bg-body) 0%, rgba(0,104,95,0.02) 100%); }
-    .hero--landing {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      background: linear-gradient(135deg, var(--bg-body) 0%, var(--bg-card) 100%);
-    }
-    .hero__price {
-      margin-top: 16px;
-      font-size: 1rem;
-      color: var(--accent);
-      font-weight: 600;
-    }
-    .urgency-badge {
-      display: inline-block;
-      background: rgba(239, 68, 68, 0.1);
-      border: 1px solid rgba(239, 68, 68, 0.3);
-      color: #ef4444;
-      font-size: 0.85rem;
-      font-weight: 600;
-      padding: 8px 16px;
-      border-radius: 100px;
-      margin-top: 16px;
-    }
-    .demo-prompts {
-      margin-top: 12px;
-      padding-left: 20px;
-      color: var(--text-secondary);
-      font-size: 0.9rem;
-    }
-    .demo-prompts li {
-      list-style: disc;
-      margin-bottom: 4px;
-    }
-    .problem-list {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      max-width: 900px;
-      margin: 0 auto;
-      text-align: center;
-    }
-    .problem-item {
-      font-size: 1.1rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      padding: 24px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-    }
-    .problem-item svg {
-      color: var(--accent);
-      margin-bottom: 12px;
-    }
-    @media (max-width: 767px) {
-      .problem-list { grid-template-columns: 1fr; gap: 16px; }
-    }
-    .benefits-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-      max-width: 800px;
-      margin: 0 auto;
-    }
-    .benefit-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 32px;
-      text-align: center;
-      font-size: 1.15rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      transition: var(--transition);
-    }
-    .benefit-card:hover {
-      border-color: var(--accent);
-      transform: translateY(-4px);
-    }
-    .benefit-card svg {
-      color: var(--accent);
-      margin-bottom: 12px;
-    }
-    @media (max-width: 767px) {
-      .benefits-grid { grid-template-columns: 1fr; }
-    }
-    .cta-form-wrapper {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 48px;
-      max-width: 900px;
-      margin: 0 auto;
-      align-items: center;
-    }
-    .cta-rodrigo {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-    .cta-rodrigo img {
-      width: 64px;
-      height: 64px;
-      border-radius: 50%;
-      object-fit: cover;
-    }
-    .cta-rodrigo-text p {
-      font-size: 0.95rem;
-      color: var(--text-secondary);
-      line-height: 1.6;
-      margin: 0;
-    }
-    .cta-rodrigo-text strong {
-      color: var(--text-primary);
-    }
-    @media (max-width: 767px) {
-      .cta-form-wrapper { grid-template-columns: 1fr; }
-      .cta-rodrigo { flex-direction: column; justify-content: center; text-align: center; }
-      .cta-rodrigo img { width: 80px; height: 80px; }
-    }
-    noscript .hero__video-bg { display: none; }
-    noscript .hero--landing { background: var(--bg-body) !important; }
-    @media (prefers-reduced-motion: reduce) {
-      .hero__video-bg { display: none; }
-      .hero--landing { background: var(--bg-body) !important; }
-    }
-    .header-minimal {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: var(--header-h);
-      z-index: 1000;
-      background: transparent;
-      border-bottom: 1px solid transparent;
-      display: flex;
-      align-items: center;
-      transition: background 0.3s ease, border-color 0.3s ease, backdrop-filter 0.3s ease;
-    }
-    .header-minimal.scrolled {
-      background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom-color: var(--border);
-      box-shadow: 0 2px 20px rgba(0,0,0,0.05);
-    }
-    .header-minimal .container {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      width: 100%;
-    }
-    .header-minimal .logo__text {
-      font-weight: 700;
-      font-size: 1.15rem;
-      color: var(--text-primary);
-    }
-  </style>
-
-  <noscript>
-    <style>
-      .hero--landing { background: var(--bg-body) !important; }
-    </style>
-  </noscript>
-</head>
-<body>
-  <a href="#main-content" class="skip-link">Saltar al contenido</a>
-
-  <header class="header-minimal" id="header">
-    <div class="container">
-      <a href="#hero" class="logo" aria-label="Ir al inicio">
-        <span class="logo__text">Secretaria Virtual</span>
-      </a>
-      <a href="#contacto" class="btn btn--small btn--nav" data-track="lead">Agendar reunión</a>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <!-- Hero -->
-    <section class="hero--landing" id="hero" aria-label="Presentación principal">
-      <div class="container hero__container">
-        <div class="hero__content">
-          <h1 class="hero__title">Menos inasistencias, más consultas.</h1>
-          <p class="hero__subtitle">Agendás. Ellos confirman. No llegan. Y no te avisan.</p>
-          <p class="hero__price">20 minutos. Sin tarjeta.</p>
-          <div class="hero__cta">
-            <a href="#contacto" class="btn btn--primary" data-track="lead" onclick="trackDemoClick('hero_button')">
-              <span>Agendar reunión sin costo</span>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </a>
-            <a href="#demo" class="btn btn--secondary">Probar demo</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Problemas -->
-    <section class="section section--problems" id="problemas" aria-labelledby="problems-title">
-      <div class="container">
-        <header class="section__header">
-          <span class="section__label">Problemas que solucionamos</span>
-          <h2 id="problems-title" class="section__title">¿Te pasa alguna de estas situaciones?</h2>
-        </header>
-        <div class="problem-list">
-          <div class="problem-item">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
-            <div>Pacientes que no llegan y no avisan</div>
-          </div>
-          <div class="problem-item">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <div>Mensajes a deshoras que no respondés</div>
-          </div>
-          <div class="problem-item">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-            <div>Turnos perdidos = ingresos perdidos</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Demo -->
-    <section class="section section--demo" id="demo" aria-labelledby="demo-title">
-      <div class="container">
-        <header class="section__header">
-          <span class="section__label">Probá antes de decidir</span>
-          <h2 id="demo-title" class="section__title">Esto responde por vos cuando dormís</h2>
-          <p class="section__subtitle">Probá el sistema. Escribile como si fueras un paciente.</p>
-        </header>
-        <div class="demo__container">
-          <div class="demo__text">
-            <p>Escribile como si fueras un paciente preguntando por un turno, obras sociales o precios. Vas a ver cómo responde en tiempo real.</p>
-            <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
-              <a href="#bot-widget" class="btn btn--primary" onclick="trackDemoClick('demo_widget_primary')">Probar demo</a>
-              <a href="#contacto" class="btn btn--secondary" data-track="lead" onclick="trackDemoClick('demo_widget_secondary')">Agendar reunión</a>
-            </div>
-          </div>
-          <div class="demo__widget-wrapper" data-animate="fade-up" id="bot-widget">
-            <div data-bot-widget></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Beneficios -->
-    <section class="section section--benefits" id="beneficios" aria-labelledby="benefits-title">
-      <div class="container">
-        <header class="section__header">
-          <span class="section__label">Beneficios</span>
-          <h2 id="benefits-title" class="section__title">¿Qué cambia en tu consultorio?</h2>
-        </header>
-        <div class="benefits-grid">
-          <div class="benefit-card">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            <div>Menos inasistencias</div>
-          </div>
-          <div class="benefit-card">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <div>Más pacientes nuevos</div>
-          </div>
-          <div class="benefit-card">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <div>Atención fuera de horario</div>
-          </div>
-          <div class="benefit-card">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>
-            <div>Menos trabajo administrativo</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA Final -->
-    <section class="section section--contact" id="contacto" aria-labelledby="contact-title">
-      <div class="container">
-        <header class="section__header">
-          <span class="section__label">Empezá hoy</span>
-          <h2 id="contact-title" class="section__title">¿Querés ver cómo funciona en tu consultorio?</h2>
-          <p class="section__subtitle">Te muestro en 20 minutos. Si te sirve, lo implementamos. Si no, no pasa nada.</p>
-        </header>
-        <div class="cta-form-wrapper">
-          <div class="cta-rodrigo">
-            <img src="assets/perfil.jpeg" alt="Rodrigo Rodriguez" loading="lazy" />
-            <div class="cta-rodrigo-text">
-              <p><strong>Hola, soy Rodrigo.</strong></p>
-              <p>Yo mismo configuro cada Secretaria Virtual y te acompaño personalmente durante toda la implementación.</p>
-            </div>
-          </div>
-          <div class="contact contact--home">
-            <form class="contact__form" action="https://formspree.io/f/rodrigo.desarrollador@gmail.com" method="POST" data-track-form="lead">
-              <div class="form__group">
-                <label for="name" class="form__label">Nombre y apellido *</label>
-                <input type="text" id="name" name="name" class="form__input" placeholder="Dr. Juan Pérez" autocomplete="name" required />
-              </div>
-              <div class="form__group">
-                <label for="especialidad" class="form__label">Especialidad</label>
-                <input type="text" id="especialidad" name="especialidad" class="form__input" placeholder="Ej: Cardiología, Pediatría" />
-              </div>
-              <div class="form__group">
-                <label for="whatsapp" class="form__label">WhatsApp *</label>
-                <input type="tel" id="whatsapp" name="whatsapp" class="form__input" placeholder="+54 9 11 1234-5678" required />
-              </div>
-              <button type="submit" class="btn btn--primary btn--block" onclick="trackFormSubmit()">Agendar reunión sin costo</button>
-              <p class="form__note" style="text-align: center; margin-top: 16px;">
-                También podés escribirme por <a href="https://wa.me/5492477614405?text=Hola%20Rodrigo,%20soy%20medico%20y%20quiero%20agendar%20una%20reuni%C3%B3n%20para%20conocer%20la%20Secretaria%20Virtual" target="_blank" rel="noopener noreferrer" data-track="contact" onclick="trackWhatsAppClick()">WhatsApp</a>.
-              </p>
-            </form>
-          </div>
-        </div>
-
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer__container">
-      <p class="footer__copy">© <span id="year"></span> Rodrigo Rodriguez. Todos los derechos reservados.</p>
-      <p class="footer__made">Hecho con 💚 en Argentina</p>
-    </div>
-  </footer>
-
-  <a href="https://wa.me/5492477614405?text=Hola%20Rodrigo,%20soy%20medico%20y%20quiero%20agendar%20una%20reuni%C3%B3n%20para%20conocer%20la%20Secretaria%20Virtual" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Agendar reunión por WhatsApp" data-track="contact" onclick="trackWhatsAppClick()">
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-  </a>
-
-  <script src="js/main.js"></script>
-  <script src="js/home.js"></script>
-  <script src="js/bot-widget.js"></script>
-
-  <script>
-    function trackDemoClick(location) {
-      if (typeof fbq !== 'undefined') fbq('track', 'Lead', { location: location });
-      if (typeof gtag !== 'undefined') gtag('event', 'click_demo', { 'event_category': 'conversion', 'event_label': location });
-    }
-    function trackFormSubmit() {
-      if (typeof fbq !== 'undefined') fbq('track', 'Lead', { source: 'contact_form' });
-      if (typeof gtag !== 'undefined') gtag('event', 'submit_demo_form', { 'event_category': 'conversion', 'event_label': 'contact_form' });
-    }
-    function trackWhatsAppClick() {
-      if (typeof fbq !== 'undefined') fbq('track', 'Contact', { source: 'whatsapp' });
-      if (typeof gtag !== 'undefined') gtag('event', 'click_whatsapp', { 'event_category': 'engagement', 'event_label': 'whatsapp_float' });
-    }
-  </script>
-</body>
-</html>
+</script></body></html>
